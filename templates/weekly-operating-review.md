@@ -1,60 +1,52 @@
 # Weekly Autonomous Inspection Operating Review
 
-**Customer/site:**  
-**Week ending:**  
-**Pilot phase:**  
-**Prepared by:**  
+**Customer/site:**  |  **Week ending:**  |  **Pilot phase:**  |  **Prepared by:**
 
 ## Executive summary
-- Overall status: Green / Yellow / Red
+- Status: Green / Yellow / Red
 - Biggest win:
 - Biggest risk:
-- Decision needed:
+- Decision needed (owner, by when):
 
-## Safety
+## Safety (reported first, never averaged)
 - Safety-critical incidents:
-- Near misses:
+- Near misses (explained / unexplained):
 - New hazards or layout changes:
-- Safety actions and owners:
+- Safety actions, owners, due dates:
 
-## Mission outcomes
-- Scheduled missions:
-- Completed missions:
-- Partial missions:
-- Aborted missions:
-- Checkpoint completion rate:
+## Scorecard vs. gate thresholds (with denominators)
+| Metric | This week | Rolling gate window | Threshold | Stratified concern? |
+|---|---|---|---|---|
+| Completion rate |  |  |  |  |
+| On-time SLA rate |  |  |  |  |
+| Interventions per task |  |  |  |  |
+| Operator min / completed |  |  |  |  |
+| Availability / MTTR |  |  |  |  |
+| Delivery latency (median) |  |  |  |  |
+| Findings acted on |  |  |  |  |
+| Cost / completed inspection |  |  |  |  |
 
 ## Interventions
-- Interventions per mission:
-- Interventions per operating hour:
-- Operator minutes consumed:
-- Top intervention causes:
-- Repeat causes:
-- Corrective actions, owners, due dates:
+- Total interventions; operator minutes consumed:
+- Top 3 causes (count, operator minutes, mission damage):
+- Repeat causes and corrective actions (owner, due date):
+- Logging audit result (log vs. telemetry discrepancies):
 
 ## Data value and adoption
-- Inspections delivered:
-- Median delivery latency:
-- Findings acted on:
-- Active customer users:
+- Inspections delivered; active customer users:
+- Findings acted on (customer-confirmed):
 - Workflow blockers:
 
-## Reliability and support
-- Robot availability:
-- Open defects by severity:
-- Support tickets:
-- Mean time to restore:
-- Software or parameter changes:
+## Reliability, support, changes
+- Open defects by severity; support tickets; restoration vs. SLA:
+- Changes this week (site, routes, software, parameters, staffing):
+- Acceptance reruns required/completed:
 
 ## Gate readiness
-- Current gate:
-- Criteria met:
-- Criteria not met:
-- Evidence required before next gate:
+- Next gate and date:
+- Criteria met / not met; evidence still missing (incl. stratum sample sizes):
 
 ## Next week
-- Operating windows:
-- Tests planned:
-- Customer actions:
-- Vendor actions:
-- Risks to watch:
+- Operating windows and tests planned:
+- Customer actions / vendor actions:
+- Risks to watch (register triggers):

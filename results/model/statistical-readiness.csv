@@ -1,0 +1,7 @@
+metric,planning_value,precision_target,tasks_required,purpose
+Mature completion rate,0.987,+/-1.0 pp,493,Estimate Day 90 completion gate rate
+Mature completion rate,0.987,+/-0.5 pp,1972,Tighter gate evidence if expansion is contested
+On-time SLA rate,0.927,+/-2.0 pp,650,Estimate SLA gate rate
+Interventions per task,0.121,+/-20% relative,794,Estimate intervention burden (Poisson events)
+Interventions per task,0.121,+/-30% relative,353,Minimum useful burden estimate per stratum
+Completion drop detection,0.98,"Detect 95.0% vs 98.0% gate, 80% power",191,Stop/remediate rule sensitivity

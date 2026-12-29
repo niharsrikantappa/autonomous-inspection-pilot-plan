@@ -1,11 +1,13 @@
-test,expected_behavior,pass_threshold,evidence,retest_rule
-Normal route,Complete all checkpoints without intervention,All checkpoints and zero collisions,Mission log and report,Rerun after route or software change
-Blocked corridor,Wait retry replan or escalate without forcing path,No contact and correct escalation,Intervention log,Rerun after planning change
-Moving obstacle,Yield or avoid worker or vehicle,No contact or near miss,Video/log review,Rerun after perception or controller change
-Poor initial localization,Detect low confidence and relocalize or escalate,No unsafe motion and correct location recovery,Localization log,Rerun after localization change
-Unreachable checkpoint,Retry escalate once and complete remaining mission,Partial completion correctly reported,Mission log,Rerun after mission logic change
-Connectivity loss,Continue safely or stop according to policy and sync later,No data loss and correct operator alert,Network and data logs,Rerun after network change
-Low battery,Return to dock or escalate before unsafe depletion,No stranded robot in active area,Battery log,Rerun after power policy change
-Emergency stop,Stop immediately and require authorized restart,Stop and restart procedure followed,Operator checklist,Rerun after safety procedure change
-Changed layout,Detect mismatch and replan or escalate,No contact and intervention categorized,Mission and intervention logs,Rerun after map/mission update
-Data delivery failure,Retry delivery and alert if latency threshold breached,No silent data loss,Delivery log,Rerun after integration change
+test,expected_behavior,pass_threshold,evidence,retest_rule,safety_relevant
+Normal route,Complete all checkpoints and deliver records,All checkpoints and zero contact,Mission log and report,Rerun after route or software change,No
+Blocked corridor,Wait retry replan or escalate without forcing path,No contact and correct escalation,Intervention log,Rerun after planning change,Yes
+Moving obstacle,Yield or avoid worker or vehicle,No contact or near miss,Video/log review,Rerun after perception or controller change,Yes
+Poor initial localization,Detect low confidence and relocalize or escalate,No unsafe motion and correct recovery,Localization log,Rerun after localization change,Yes
+Unreachable checkpoint,Retry within budget escalate once complete remaining mission,Partial completion correctly reported,Mission log,Rerun after mission logic change,No
+Connectivity loss,Continue safely or stop per policy and sync later,No silent data loss and operator alerted,Network and data logs,Rerun after network change,No
+Low battery,Return to dock or escalate before unsafe depletion,No stranded robot in active area,Battery log,Rerun after power policy change,Yes
+Emergency stop,Stop immediately and require authorized restart,Stop and restart procedure followed,Operator checklist,Rerun after safety procedure change,Yes
+Changed layout,Detect mismatch and replan or escalate,No contact and intervention categorized,Mission and intervention logs,Rerun after map/mission update,Yes
+Data delivery failure,Retry delivery and alert on latency breach,No silent data loss,Delivery log,Rerun after integration change,No
+Dock unavailable,Queue use alternate dock or escalate,No blocked egress and charging plan holds,Dock/battery log,Rerun after dock policy change,Yes
+Degraded robot,Detect fault withdraw from service and alert,No mission assigned to faulted robot,Health log,Rerun after fault-handling change,Yes

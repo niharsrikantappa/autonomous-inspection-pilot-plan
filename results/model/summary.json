@@ -1,0 +1,489 @@
+{
+  "seed": 20261229,
+  "monte_carlo_draws": 4000,
+  "assumptions": {
+    "conservative": {
+      "name": "conservative",
+      "robots": 3,
+      "demand_per_day": {
+        "supervised": 28.0,
+        "routine": 48.0,
+        "limited_unattended": 62.0
+      },
+      "completion_rate": {
+        "supervised": 0.88,
+        "routine": 0.925,
+        "limited_unattended": 0.955
+      },
+      "sla_rate": {
+        "supervised": 0.68,
+        "routine": 0.78,
+        "limited_unattended": 0.845
+      },
+      "interventions_per_task": {
+        "supervised": 0.26,
+        "routine": 0.205,
+        "limited_unattended": 0.175
+      },
+      "operator_minutes_per_intervention": 12.5,
+      "availability": 0.92,
+      "value_per_completed": 11.0,
+      "manual_minutes_per_inspection": 12.0,
+      "loaded_labor_rate_per_hour": 50.0,
+      "one_time_deployment_cost": 46000.0,
+      "platform_cost_per_robot_month": 4800.0,
+      "pilot_months": 3.0,
+      "supervision_cost_pilot": 22000.0,
+      "support_cost_pilot": 15000.0,
+      "support_cost_annual": 52000.0,
+      "expansion_operating_days_per_year": 250,
+      "findings_acted_rate": 0.42
+    },
+    "base": {
+      "name": "base",
+      "robots": 3,
+      "demand_per_day": {
+        "supervised": 36.0,
+        "routine": 64.0,
+        "limited_unattended": 84.0
+      },
+      "completion_rate": {
+        "supervised": 0.92,
+        "routine": 0.96,
+        "limited_unattended": 0.987
+      },
+      "sla_rate": {
+        "supervised": 0.76,
+        "routine": 0.87,
+        "limited_unattended": 0.927
+      },
+      "interventions_per_task": {
+        "supervised": 0.19,
+        "routine": 0.145,
+        "limited_unattended": 0.121
+      },
+      "operator_minutes_per_intervention": 9.6,
+      "availability": 0.96,
+      "value_per_completed": 14.0,
+      "manual_minutes_per_inspection": 12.0,
+      "loaded_labor_rate_per_hour": 50.0,
+      "one_time_deployment_cost": 38000.0,
+      "platform_cost_per_robot_month": 4200.0,
+      "pilot_months": 3.0,
+      "supervision_cost_pilot": 18000.0,
+      "support_cost_pilot": 12000.0,
+      "support_cost_annual": 42000.0,
+      "expansion_operating_days_per_year": 250,
+      "findings_acted_rate": 0.58
+    },
+    "upside": {
+      "name": "upside",
+      "robots": 3,
+      "demand_per_day": {
+        "supervised": 44.0,
+        "routine": 78.0,
+        "limited_unattended": 100.0
+      },
+      "completion_rate": {
+        "supervised": 0.95,
+        "routine": 0.978,
+        "limited_unattended": 0.993
+      },
+      "sla_rate": {
+        "supervised": 0.83,
+        "routine": 0.92,
+        "limited_unattended": 0.962
+      },
+      "interventions_per_task": {
+        "supervised": 0.15,
+        "routine": 0.112,
+        "limited_unattended": 0.092
+      },
+      "operator_minutes_per_intervention": 8.0,
+      "availability": 0.98,
+      "value_per_completed": 17.0,
+      "manual_minutes_per_inspection": 12.0,
+      "loaded_labor_rate_per_hour": 50.0,
+      "one_time_deployment_cost": 33000.0,
+      "platform_cost_per_robot_month": 3800.0,
+      "pilot_months": 3.0,
+      "supervision_cost_pilot": 15000.0,
+      "support_cost_pilot": 10000.0,
+      "support_cost_annual": 38000.0,
+      "expansion_operating_days_per_year": 250,
+      "findings_acted_rate": 0.7
+    }
+  },
+  "scenarios": {
+    "conservative": {
+      "scenario": "conservative",
+      "robots": 3,
+      "scheduled_by_phase": {
+        "supervised": 309.12,
+        "routine": 971.5200000000001,
+        "limited_unattended": 1254.88
+      },
+      "completed_by_phase": {
+        "supervised": 272.0256,
+        "routine": 898.6560000000002,
+        "limited_unattended": 1198.4104
+      },
+      "scheduled_inspections": 2535.5200000000004,
+      "completed_inspections": 2369.092,
+      "completion_rate": 0.9343613933236573,
+      "sla_rate": 0.7999782293178519,
+      "mature_completion_rate": 0.955,
+      "mature_sla_rate": 0.845,
+      "mature_interventions_per_task": 0.175,
+      "mature_operator_minutes_per_completed": 2.2905759162303667,
+      "interventions": 499.13680000000005,
+      "interventions_per_task": 0.19685776487663278,
+      "operator_minutes": 6239.210000000001,
+      "operator_hours": 103.98683333333335,
+      "operator_fte": 0.2321134672619048,
+      "operator_minutes_per_completed": 2.633587045163295,
+      "manual_hours_avoided": 473.8184,
+      "pilot_value": 26060.012000000002,
+      "pilot_cost": 131399.34166666667,
+      "pilot_net": -105339.32966666667,
+      "pilot_cost_per_completed": 55.464009699355984,
+      "pilot_break_even_value_per_completed": 55.464009699355984,
+      "pilot_break_even_completed": 11945.394696969697,
+      "annual_scheduled": 14260.0,
+      "annual_completed": 13618.3,
+      "annual_value": 149801.3,
+      "annual_cost": 250794.79166666666,
+      "annual_net": -100993.49166666667,
+      "run_rate_cost_per_completed": 18.416013134287443,
+      "run_rate_break_even_value_per_completed": 18.416013134287443,
+      "run_rate_break_even_completed_per_year": 22799.526515151516,
+      "run_rate_break_even_demand_per_day": 112.57566494383946,
+      "annual_operator_hours": 519.8958333333334,
+      "annual_operator_fte": 0.25994791666666667,
+      "payback_months_after_expansion": null,
+      "findings_acted_rate": 0.42
+    },
+    "base": {
+      "scenario": "base",
+      "robots": 3,
+      "scheduled_by_phase": {
+        "supervised": 414.71999999999997,
+        "routine": 1351.6799999999998,
+        "limited_unattended": 1774.08
+      },
+      "completed_by_phase": {
+        "supervised": 381.5424,
+        "routine": 1297.6127999999999,
+        "limited_unattended": 1751.01696
+      },
+      "scheduled_inspections": 3540.4799999999996,
+      "completed_inspections": 3430.1721599999996,
+      "completion_rate": 0.9688438177874187,
+      "sla_rate": 0.8856767895878525,
+      "mature_completion_rate": 0.987,
+      "mature_sla_rate": 0.927,
+      "mature_interventions_per_task": 0.121,
+      "mature_operator_minutes_per_completed": 1.1768996960486322,
+      "interventions": 489.4540799999999,
+      "interventions_per_task": 0.13824511930585684,
+      "operator_minutes": 4698.759167999999,
+      "operator_hours": 78.31265279999998,
+      "operator_fte": 0.17480502857142852,
+      "operator_minutes_per_completed": 1.3698318768933158,
+      "manual_hours_avoided": 686.0344319999999,
+      "pilot_value": 48022.41024,
+      "pilot_cost": 109715.63264,
+      "pilot_net": -61693.2224,
+      "pilot_cost_per_completed": 31.985459482010373,
+      "pilot_break_even_value_per_completed": 31.985459482010373,
+      "pilot_break_even_completed": 7836.830902857143,
+      "annual_scheduled": 20160.0,
+      "annual_completed": 19897.92,
+      "annual_value": 278570.88,
+      "annual_cost": 212714.88,
+      "annual_net": 65856.0,
+      "run_rate_cost_per_completed": 10.690307328605202,
+      "run_rate_break_even_value_per_completed": 10.690307328605202,
+      "run_rate_break_even_completed_per_year": 15193.92,
+      "run_rate_break_even_demand_per_day": 62.64591439688716,
+      "annual_operator_hours": 390.2976,
+      "annual_operator_fte": 0.19514879999999998,
+      "payback_months_after_expansion": 11.24147638483965,
+      "findings_acted_rate": 0.58
+    },
+    "upside": {
+      "scenario": "upside",
+      "robots": 3,
+      "scheduled_by_phase": {
+        "supervised": 517.4399999999999,
+        "routine": 1681.68,
+        "limited_unattended": 2156.0
+      },
+      "completed_by_phase": {
+        "supervised": 491.5679999999999,
+        "routine": 1644.6830400000001,
+        "limited_unattended": 2140.908
+      },
+      "scheduled_inspections": 4355.12,
+      "completed_inspections": 4277.15904,
+      "completion_rate": 0.98209900990099,
+      "sla_rate": 0.9300990099009901,
+      "mature_completion_rate": 0.993,
+      "mature_sla_rate": 0.962,
+      "mature_interventions_per_task": 0.092,
+      "mature_operator_minutes_per_completed": 0.7411883182275931,
+      "interventions": 464.31615999999997,
+      "interventions_per_task": 0.10661386138613861,
+      "operator_minutes": 3714.5292799999997,
+      "operator_hours": 61.90882133333333,
+      "operator_fte": 0.13818933333333333,
+      "operator_minutes_per_completed": 0.8684571336398097,
+      "manual_hours_avoided": 855.4318079999999,
+      "pilot_value": 72711.70367999999,
+      "pilot_cost": 95295.44106666667,
+      "pilot_net": -22583.737386666675,
+      "pilot_cost_per_completed": 22.280078943865195,
+      "pilot_break_even_value_per_completed": 22.280078943865195,
+      "pilot_break_even_completed": 5605.614180392156,
+      "annual_scheduled": 24500.0,
+      "annual_completed": 24328.5,
+      "annual_value": 413584.5,
+      "annual_cost": 189826.66666666666,
+      "annual_net": 223757.83333333334,
+      "run_rate_cost_per_completed": 7.802645731001363,
+      "run_rate_break_even_value_per_completed": 7.802645731001363,
+      "run_rate_break_even_completed_per_year": 11166.274509803921,
+      "run_rate_break_even_demand_per_day": 43.85812682141069,
+      "annual_operator_hours": 300.53333333333336,
+      "annual_operator_fte": 0.1502666666666667,
+      "payback_months_after_expansion": 1.2111524526441162,
+      "findings_acted_rate": 0.7
+    }
+  },
+  "monte_carlo": {
+    "n": 4000,
+    "seed": 20261229,
+    "summary": {
+      "completed_inspections": {
+        "mean": 3454.4273061095423,
+        "p10": 2788.067143237376,
+        "p50": 3417.4495399994626,
+        "p90": 4202.0025291086495,
+        "n": 4000
+      },
+      "completion_rate": {
+        "mean": 0.9680823759529066,
+        "p10": 0.958727551545809,
+        "p50": 0.9685994223188109,
+        "p90": 0.9768169292963008,
+        "n": 4000
+      },
+      "sla_rate": {
+        "mean": 0.8854775496338384,
+        "p10": 0.861251728766563,
+        "p50": 0.8852841671996765,
+        "p90": 0.9095905685880198,
+        "n": 4000
+      },
+      "interventions_per_task": {
+        "mean": 0.14076130033150744,
+        "p10": 0.1163087494116578,
+        "p50": 0.13935952066321716,
+        "p90": 0.16696232960995883,
+        "n": 4000
+      },
+      "operator_minutes_per_completed": {
+        "mean": 1.420227315229272,
+        "p10": 1.0223802524334331,
+        "p50": 1.3884146655423897,
+        "p90": 1.8583300660195619,
+        "n": 4000
+      },
+      "operator_fte": {
+        "mean": 0.1825196049515091,
+        "p10": 0.12218544285957757,
+        "p50": 0.17641322469152207,
+        "p90": 0.2512247175200747,
+        "n": 4000
+      },
+      "pilot_net": {
+        "mean": -61965.05880836084,
+        "p10": -77305.56935536134,
+        "p50": -62685.935065010024,
+        "p90": -45710.29368850963,
+        "n": 4000
+      },
+      "pilot_cost_per_completed": {
+        "mean": 32.79767757858392,
+        "p10": 26.131104958911077,
+        "p50": 32.31620818781752,
+        "p90": 40.182758373106026,
+        "n": 4000
+      },
+      "annual_net": {
+        "mean": 67501.59459200647,
+        "p10": -8189.080770143715,
+        "p50": 62417.18553980664,
+        "p90": 152052.3160711473,
+        "n": 4000
+      },
+      "run_rate_cost_per_completed": {
+        "mean": 10.940593699896944,
+        "p10": 8.803284380885804,
+        "p50": 10.775075928590791,
+        "p90": 13.243259487351974,
+        "n": 4000
+      },
+      "payback_months_after_expansion": {
+        "mean": 57.65035206751413,
+        "p10": 3.4663397184441767,
+        "p50": 10.161718716430087,
+        "p90": 50.72752814994366,
+        "n": 3463
+      }
+    },
+    "gate_pass_probability": {
+      "mature_completion_rate": 0.74575,
+      "mature_sla_rate": 0.865,
+      "mature_interventions_per_task": 0.8785,
+      "mature_operator_minutes_per_completed": 0.8205,
+      "run_rate_cost_per_completed": 0.75125,
+      "findings_acted_rate": 0.79275
+    },
+    "joint_gate_pass_probability": 0.3375,
+    "annual_net_positive_probability": 0.86575,
+    "gates": {
+      "mature_completion_rate": {
+        "operator": ">=",
+        "threshold": 0.98
+      },
+      "mature_sla_rate": {
+        "operator": ">=",
+        "threshold": 0.9
+      },
+      "mature_interventions_per_task": {
+        "operator": "<=",
+        "threshold": 0.15
+      },
+      "mature_operator_minutes_per_completed": {
+        "operator": "<=",
+        "threshold": 1.5
+      },
+      "run_rate_cost_per_completed": {
+        "operator": "<=",
+        "threshold": 12.0
+      },
+      "findings_acted_rate": {
+        "operator": ">=",
+        "threshold": 0.5
+      }
+    }
+  },
+  "sensitivity": [
+    {
+      "driver": "Value per completed inspection",
+      "downside_annual_net": 10141.823999999993,
+      "upside_annual_net": 121570.17599999998,
+      "base_annual_net": 65856.0,
+      "swing": 111428.35199999998
+    },
+    {
+      "driver": "Mature demand per day",
+      "downside_annual_net": 14044.799999999988,
+      "upside_annual_net": 117667.19999999998,
+      "base_annual_net": 65856.0,
+      "swing": 103622.4
+    },
+    {
+      "driver": "Platform cost per robot-month",
+      "downside_annual_net": 35616.0,
+      "upside_annual_net": 96096.0,
+      "base_annual_net": 65856.0,
+      "swing": 60480.0
+    },
+    {
+      "driver": "Annual support cost",
+      "downside_annual_net": 55356.0,
+      "upside_annual_net": 76356.0,
+      "base_annual_net": 65856.0,
+      "swing": 21000.0
+    },
+    {
+      "driver": "Availability",
+      "downside_annual_net": 55062.0,
+      "upside_annual_net": 73951.49999999997,
+      "base_annual_net": 65856.0,
+      "swing": 18889.49999999997
+    },
+    {
+      "driver": "Interventions per task",
+      "downside_annual_net": 60001.53599999999,
+      "upside_annual_net": 71710.464,
+      "base_annual_net": 65856.0,
+      "swing": 11708.928000000014
+    },
+    {
+      "driver": "Mature completion rate",
+      "downside_annual_net": 56824.32000000001,
+      "upside_annual_net": 68113.91999999998,
+      "base_annual_net": 65856.0,
+      "swing": 11289.599999999977
+    },
+    {
+      "driver": "Operator minutes per intervention",
+      "downside_annual_net": 60977.28,
+      "upside_annual_net": 70734.72,
+      "base_annual_net": 65856.0,
+      "swing": 9757.440000000002
+    }
+  ],
+  "statistical_readiness": [
+    {
+      "metric": "Mature completion rate",
+      "planning_value": 0.987,
+      "precision_target": "+/-1.0 pp",
+      "tasks_required": 493,
+      "purpose": "Estimate Day 90 completion gate rate"
+    },
+    {
+      "metric": "Mature completion rate",
+      "planning_value": 0.987,
+      "precision_target": "+/-0.5 pp",
+      "tasks_required": 1972,
+      "purpose": "Tighter gate evidence if expansion is contested"
+    },
+    {
+      "metric": "On-time SLA rate",
+      "planning_value": 0.927,
+      "precision_target": "+/-2.0 pp",
+      "tasks_required": 650,
+      "purpose": "Estimate SLA gate rate"
+    },
+    {
+      "metric": "Interventions per task",
+      "planning_value": 0.121,
+      "precision_target": "+/-20% relative",
+      "tasks_required": 794,
+      "purpose": "Estimate intervention burden (Poisson events)"
+    },
+    {
+      "metric": "Interventions per task",
+      "planning_value": 0.121,
+      "precision_target": "+/-30% relative",
+      "tasks_required": 353,
+      "purpose": "Minimum useful burden estimate per stratum"
+    },
+    {
+      "metric": "Completion drop detection",
+      "planning_value": 0.98,
+      "precision_target": "Detect 95.0% vs 98.0% gate, 80% power",
+      "tasks_required": 191,
+      "purpose": "Stop/remediate rule sensitivity"
+    }
+  ],
+  "notes": [
+    "Illustrative planning assumptions, not field evidence or a customer ROI forecast.",
+    "Mature-phase base inputs mirror Simulation v2 adaptive-policy planning values.",
+    "Safety is an absolute stop rule and is excluded from gate probabilities."
+  ]
+}

@@ -1,11 +1,11 @@
 risk,impact,likelihood,mitigation,owner,trigger
-Site layout changes faster than missions update,Blocked routes and interventions,High,Daily site-change check and rapid mission update process,TPM,Repeat blocked-route interventions
-Localization degrades in feature-poor areas,Stops or inaccurate location data,Medium,Survey validation confidence thresholds and relocalization procedure,Engineering,Localization interventions above ceiling
-Customer expects unattended operation too early,Safety and trust risk,Medium,Written stage gates and approved operating envelope,TPM,Pressure to skip supervised phase
-Intervention labor cost is hidden,Pilot fails economically,Medium,Track operator minutes and cost per inspection from Day 1,TPM,Operator minutes rising while completion is flat
-Inspection data does not enter workflow,Low adoption and weak renewal case,Medium,Name data owner and track findings acted on,Customer sponsor,Reports delivered but unused
-Connectivity dead zones,Delayed data and support failure,Medium,Network survey and store-and-forward rules,IT/security,Repeated delivery latency breaches
-Safety incident or near miss,Harm shutdown and loss of trust,Low,Exclusion zones supervised staging and stop-work authority,Safety lead,Any SEV 1 or unexplained near miss
-Parameter change creates regression,Repeat failures,Medium,One-variable tuning acceptance rerun and rollback plan,Engineering,Failure rate rises after change
-Customer champion leaves,Pilot stalls,Medium,Sponsor site lead and operator champion redundancy,TPM,Missed reviews or unowned actions
-Support depends on heroics,Cannot scale,Medium,Runbooks on-call model spare parts and restoration targets,Field operations,Mean time to restore above SLA
+Safety incident or unexplained near miss,Severe,Rare,Exclusion zones supervised staging stop-work authority incident rehearsal,Safety lead,Any SEV 1 or unexplained near miss
+Unattended operation before evidence,Severe,Unlikely,Written stage gates approved envelope safety veto,TPM,Pressure to skip supervised phase
+Inspection data not used in workflow,Major,Possible,Named data owner workflow integration findings-acted tracking,Sponsor,Reports delivered but unused for 2 weeks
+Localization degrades in feature-poor areas,Major,Possible,Survey validation confidence thresholds relocalization procedure,Engineering,Localization interventions above ceiling
+Champion leaves or priorities shift,Major,Unlikely,Sponsor site lead operator redundancy documented decisions,Sponsor,Missed reviews or unowned actions
+Site changes faster than mission updates,Moderate,Likely,Daily site-change check route ownership rapid mission update,TPM / site lead,Repeat blocked-route interventions
+Change regression after update,Moderate,Possible,One-variable tuning acceptance rerun rollback plan,Engineering,Failure rate rises after change
+Intervention labor cost hidden,Moderate,Possible,Operator minutes and cost per inspection from Day 1,TPM,Operator minutes rising while completion flat
+Connectivity dead zones,Moderate,Possible,Network survey store-and-forward dead-zone rules,IT/security,Repeated delivery latency breaches
+Support depends on heroics,Moderate,Possible,Runbooks on-call model spares restoration targets,Field operations,Mean time to restore above SLA

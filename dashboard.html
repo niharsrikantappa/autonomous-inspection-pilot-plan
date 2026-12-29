@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>90-Day Autonomous Inspection Pilot Dashboard</title>
+<style>
+body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;margin:0;background:#f1f5f9;color:#1f2937}
+header{background:#17365d;color:#fff;padding:28px 36px}
+header h1{margin:0 0 6px;font-size:26px} header p{margin:0;color:#d7e6f2;max-width:900px;line-height:1.5}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 48px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:26px}
+.card{background:#fff;border:1px solid #dbe4ee;border-top:5px solid #0f766e;border-radius:10px;padding:16px;text-align:center}
+.label{font-size:12px;font-weight:700;letter-spacing:.06em;color:#475569;text-transform:uppercase}
+.value{font-size:30px;font-weight:800;color:#17365d;margin:8px 0 2px}
+.gate{font-size:13px;color:#64748b}
+section{background:#fff;border:1px solid #dbe4ee;border-radius:10px;padding:22px 26px;margin-bottom:22px}
+h2{color:#17365d;margin:0 0 6px;font-size:20px} .note{color:#64748b;font-size:14px;line-height:1.55;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #e2e8f0}
+th{color:#17365d} td:nth-child(n+2){white-space:nowrap}
+.barcell{width:42%} .bar{background:#e2e8f0;border-radius:6px;height:14px}
+.bar span{display:block;height:14px;border-radius:6px;background:#0f766e}
+.safety{border-left:6px solid #b42318;background:#fef3f2}
+footer{color:#64748b;font-size:13.5px;line-height:1.6}
+</style></head><body>
+<header><h1>90-Day Autonomous Inspection Pilot Dashboard</h1>
+<p>Decision-grade pilot operating system: staged deployment, measurable Day 90 gates, and
+expansion economics under explicit assumptions. Base-case mature phase (Days 61-90) shown in cards.</p></header>
+<main>
+<div class="cards"><div class="card"><div class="label">Mature completion</div><div class="value">98.7%</div><div class="gate">Gate >= 98%</div></div><div class="card"><div class="label">Mature on-time SLA</div><div class="value">92.7%</div><div class="gate">Gate >= 90%</div></div><div class="card"><div class="label">Interventions / task</div><div class="value">0.121</div><div class="gate">Gate <= 0.150</div></div><div class="card"><div class="label">Operator min / completed</div><div class="value">1.18</div><div class="gate">Gate <= 1.50</div></div><div class="card"><div class="label">Run-rate cost / completed</div><div class="value">$10.69</div><div class="gate">Gate <= $12.00</div></div><div class="card"><div class="label">All gates pass (MC)</div><div class="value">33.8%</div><div class="gate">n=4,000 draws</div></div></div>
+<section class="safety"><h2>Safety status (separate, absolute)</h2>
+<p class="note">Safety is never averaged into a score. Any safety-critical incident stops operation,
+preserves evidence, and requires formal review before restart. The Monte Carlo gate probabilities below
+cover only the six measurable operational/economic gates.</p></section>
+<section><h2>Scenario economics</h2>
+<p class="note">The 90-day pilot carries one-time deployment cost and is expected to net negative;
+the Day 90 decision turns on the expansion run rate, safety, adoption, and support evidence.
+All inputs are illustrative planning assumptions, not a customer ROI forecast.</p>
+<table><tr><th>Scenario</th><th>Completed (90d)</th><th>Pilot net</th><th>Pilot $/completed</th>
+<th>Expansion annual net</th><th>Run-rate $/completed</th><th>Payback after expansion</th></tr>
+<tr><td>Conservative</td><td>2,369</td><td>-$105,339</td><td>$55.46</td><td>-$100,993</td><td>$18.42</td><td>n/a</td></tr><tr><td>Base</td><td>3,430</td><td>-$61,693</td><td>$31.99</td><td>$65,856</td><td>$10.69</td><td>11.2 mo</td></tr><tr><td>Upside</td><td>4,277</td><td>-$22,584</td><td>$22.28</td><td>$223,758</td><td>$7.80</td><td>1.2 mo</td></tr></table></section>
+<section><h2>Day 90 gate pass probability</h2>
+<p class="note">Monte Carlo, n=4,000 draws, seed 20261229. All six gates pass together in
+<strong>33.8%</strong> of draws; expansion annual net is positive in
+<strong>86.6%</strong>. The binding constraints are completion
+precision and run-rate cost, which is where pilot evidence and commercial negotiation should focus.</p>
+<table><tr><th>Gate</th><th></th><th>Pass probability</th></tr><tr><td>Interventions/task <= 0.15</td><td class="barcell"><div class="bar"><span style="width:87.8%"></span></div></td><td>87.8%</td></tr><tr><td>On-time SLA >= 90%</td><td class="barcell"><div class="bar"><span style="width:86.5%"></span></div></td><td>86.5%</td></tr><tr><td>Operator min/completed <= 1.5</td><td class="barcell"><div class="bar"><span style="width:82.0%"></span></div></td><td>82.0%</td></tr><tr><td>Findings acted on >= 50%</td><td class="barcell"><div class="bar"><span style="width:79.3%"></span></div></td><td>79.3%</td></tr><tr><td>Run-rate cost/completed <= $12</td><td class="barcell"><div class="bar"><span style="width:75.1%"></span></div></td><td>75.1%</td></tr><tr><td>Completion >= 98%</td><td class="barcell"><div class="bar"><span style="width:74.6%"></span></div></td><td>74.6%</td></tr></table></section>
+<section><h2>Monte Carlo outcome ranges</h2>
+<table><tr><th>Outcome</th><th>P10</th><th>Median</th><th>P90</th></tr><tr><td>Completed inspections (90 days)</td><td>2,788</td><td>3,417</td><td>4,202</td></tr><tr><td>Pilot net</td><td>-$77,306</td><td>-$62,686</td><td>-$45,710</td></tr><tr><td>Expansion annual net</td><td>-$8,189</td><td>$62,417</td><td>$152,052</td></tr><tr><td>Run-rate cost / completed</td><td>$8.80</td><td>$10.78</td><td>$13.24</td></tr><tr><td>Operator FTE burden (pilot)</td><td>0.12</td><td>0.18</td><td>0.25</td></tr></table></section>
+<section><h2>Sensitivity: expansion annual net</h2>
+<p class="note">One-at-a-time variants around the base case. Value per inspection, mature demand,
+and platform cost dominate; intervention burden matters operationally but is not the largest
+economic swing at base-case operator minutes.</p>
+<table><tr><th>Driver</th><th>Downside</th><th>Upside</th><th>Swing</th></tr><tr><td>Value per completed inspection</td><td>$10,142</td><td>$121,570</td><td>$111,428</td></tr><tr><td>Mature demand per day</td><td>$14,045</td><td>$117,667</td><td>$103,622</td></tr><tr><td>Platform cost per robot-month</td><td>$35,616</td><td>$96,096</td><td>$60,480</td></tr><tr><td>Annual support cost</td><td>$55,356</td><td>$76,356</td><td>$21,000</td></tr><tr><td>Availability</td><td>$55,062</td><td>$73,951</td><td>$18,889</td></tr><tr><td>Interventions per task</td><td>$60,002</td><td>$71,710</td><td>$11,709</td></tr><tr><td>Mature completion rate</td><td>$56,824</td><td>$68,114</td><td>$11,290</td></tr><tr><td>Operator minutes per intervention</td><td>$60,977</td><td>$70,735</td><td>$9,757</td></tr></table></section>
+<section><h2>Statistical readiness</h2>
+<p class="note">Scheduled tasks required for gate-rate precision (normal/Poisson planning approximations).
+Stratify by zone, shift, and condition; no stratum should be judged on a handful of missions.</p>
+<table><tr><th>Metric</th><th>Precision target</th><th>Tasks required</th><th>Purpose</th></tr><tr><td>Mature completion rate</td><td>+/-1.0 pp</td><td>493</td><td>Estimate Day 90 completion gate rate</td></tr><tr><td>Mature completion rate</td><td>+/-0.5 pp</td><td>1,972</td><td>Tighter gate evidence if expansion is contested</td></tr><tr><td>On-time SLA rate</td><td>+/-2.0 pp</td><td>650</td><td>Estimate SLA gate rate</td></tr><tr><td>Interventions per task</td><td>+/-20% relative</td><td>794</td><td>Estimate intervention burden (Poisson events)</td></tr><tr><td>Interventions per task</td><td>+/-30% relative</td><td>353</td><td>Minimum useful burden estimate per stratum</td></tr><tr><td>Completion drop detection</td><td>Detect 95.0% vs 98.0% gate, 80% power</td><td>191</td><td>Stop/remediate rule sensitivity</td></tr></table></section>
+<footer>Generated by <code>python3 src/run_model.py</code>. Companion projects:
+<a href="https://github.com/niharsrikantappa/autonomous-site-inspection-simulator">Deployment Simulator</a> (how missions fail and scale) and
+<a href="https://github.com/niharsrikantappa/autonomy-telemetry-incident-triage">Telemetry and Incident Triage Analyzer</a> (how to diagnose operations).
+Illustrative planning model; no confidential customer information and no real customer deployment is claimed.</footer>
+</main></body></html>

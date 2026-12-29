@@ -1,18 +1,14 @@
 # Autonomous Inspection Incident Report
 
-**Incident ID:**  
-**Date/time:**  
-**Site/zone:**  
-**Robot/mission/checkpoint:**  
-**Severity:** SEV 1 / SEV 2 / SEV 3 / SEV 4  
-**Reported by:**  
+**Incident ID:**  |  **Date/time (with timezone):**  |  **Site/zone:**
+**Robot/mission/checkpoint:**  |  **Severity:** SEV 1 / 2 / 3 / 4  |  **Reported by:**
 
 ## Summary
 What happened, in plain English:
 
 ## Impact
 - People:
-- Mission:
+- Mission/inspections:
 - Data:
 - Customer operations:
 - Robot/hardware:
@@ -21,37 +17,31 @@ What happened, in plain English:
 - Detection:
 - Robot response:
 - Operator response:
-- Customer notification:
+- Customer notification (who, when):
+- Area made safe:
 - Restoration:
 
 ## Classification
-- Perception
-- Localization
-- Planning
-- Environment change
-- Connectivity
-- Hardware
-- Customer process
-- Operator error
-- Unknown
+Trigger: blocked route / localization / perception / planning / connectivity /
+hardware / battery / customer process / safety stop / operator error / unknown
+Root-cause owner: engineering / field operations / customer site / IT / unknown
+Repeat cause? Yes / No — prior incident IDs:
 
-## Evidence preserved
-- Logs:
-- Images/video:
-- Map/mission version:
-- Software/parameter version:
-- Operator notes:
+## Evidence preserved (before reboot/reset)
+- [ ] Robot logs  - [ ] Images/video  - [ ] Map/mission version
+- [ ] Software/parameter version  - [ ] Operator notes  - [ ] Telemetry export
 
 ## Root cause
-Confirmed cause, contributing factors, and unknowns:
+Confirmed cause, contributing factors, and remaining unknowns:
 
 ## Corrective actions
-| Action | Owner | Due date | Verification |
+| Action | Owner | Due date | Verification method |
 |---|---|---|---|
 |  |  |  |  |
 
 ## Restart decision
 - Approved to restart: Yes / No
-- Approved by:
-- Conditions:
-- Retest required:
+- Approved by (safety lead required for SEV 1):
+- Conditions / narrowed envelope:
+- Acceptance retest required:
+- Gate impact (evidence reset scope):

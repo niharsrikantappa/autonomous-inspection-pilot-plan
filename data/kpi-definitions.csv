@@ -1,15 +1,18 @@
-category,metric,definition,gate_use
-Mission outcome,Mission success rate,Completed missions divided by scheduled missions,Day 30/60/90
-Mission outcome,Checkpoint completion rate,Completed checkpoints divided by scheduled checkpoints,Day 30/60/90
-Autonomy quality,Interventions per mission,Total operator interventions divided by scheduled missions,Day 60/90
-Autonomy quality,Interventions per operating hour,Total interventions divided by robot operating hours,Day 60/90
-Autonomy quality,Recovery success rate,Successful automatic recoveries divided by recovery attempts,Day 30/60
-Safety,Safety-critical incidents,Count of incidents involving harm collision or unsafe behavior,All gates
-Safety,Near misses,Count of events that could plausibly have caused harm or contact,All gates
-Reliability,Robot availability,Available scheduled operating time divided by total scheduled operating time,Day 60/90
-Reliability,Mean time to restore,Average minutes from incident detection to restored operation,Day 60/90
-Data value,Inspection delivery latency,Minutes from mission completion to customer-usable report,Day 30/60/90
-Data value,Findings acted on,Customer-confirmed actions resulting from inspection findings,Day 60/90
-Adoption,Active customer users,Unique customer users accessing inspection output each week,Day 60/90
-Economics,Operator minutes per completed inspection,Total operator minutes divided by completed inspections,Day 60/90
-Economics,Cost per completed inspection,Allocated pilot operating cost divided by completed inspections,Day 90
+category,metric,definition,denominator,gate_use,illustrative_threshold
+Safety,Safety-critical incidents,Count of harm contact or unsafe behavior events,n/a,All gates (absolute),0
+Safety,Near misses,Events that could plausibly have caused harm or contact,n/a,All gates,0 unexplained
+Mission outcome,Completion rate,Completed inspections divided by scheduled inspections,Scheduled inspections,Day 90 mature,>=98%
+Mission outcome,Checkpoint completion rate,Completed checkpoints divided by scheduled checkpoints,Scheduled checkpoints,Days 30/60/90,>=90% Day 30; >=95% Day 60 window
+Mission outcome,On-time SLA rate,Inspections completed inside SLA window divided by scheduled,Scheduled inspections,Day 90 mature,>=90%
+Autonomy quality,Interventions per task,Operator interventions divided by scheduled inspections,Scheduled inspections,Day 90 mature,<=0.15
+Autonomy quality,Interventions per operating hour,Interventions divided by robot operating hours,Operating hours,Trend/comparison,Site-agreed ceiling
+Autonomy quality,Auto-recovery rate,Successful automatic recoveries divided by recovery attempts,Recovery attempts,Days 30/60,Site-agreed floor
+Autonomy quality,Repeat-cause share,Interventions from previously seen causes divided by all interventions,All interventions,Weekly review,Declining trend
+Reliability,Availability,Available scheduled time divided by scheduled operating time,Scheduled time,Days 60/90,>=95%
+Reliability,Mean time to restore,Minutes from detection to restored operation,Incidents,Days 60/90,Within support SLA
+Data value,Delivery latency,Minutes from mission completion to customer-usable report,Completed inspections,Days 30/60/90,Within agreed window
+Data value,Findings acted on,Customer-confirmed actions divided by delivered findings,Delivered findings,Day 90,>=50%
+Adoption,Active customer users,Unique users accessing inspection output per week,n/a,Days 60/90,Site-agreed floor
+Economics,Operator minutes per completed,Total operator minutes divided by completed inspections,Completed inspections,Day 90 mature,<=1.5
+Economics,Cost per completed inspection,Allocated operating cost divided by completed inspections,Completed inspections,Day 90 run rate,<= $12
+Data quality,Missing record rate,Missing mission/intervention records divided by expected records,Expected records,Weekly,<=10% (stop rule above)
