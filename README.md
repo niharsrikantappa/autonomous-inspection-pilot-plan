@@ -1,9 +1,18 @@
 # 90-Day Autonomous Inspection Pilot Plan
 
-**Author:** Nihar Srikantappa  
-**Purpose:** A portfolio project showing how I would plan, govern, measure, and scale a customer deployment of autonomous inspection robots in a dynamic construction or industrial environment.
+A deployment framework for planning, governing, measuring, and scaling autonomous inspection robots in dynamic construction and industrial environments.
 
-**Important scope note:** This is a hypothetical planning artifact based on public information about autonomous inspection deployments and my enterprise AI implementation experience. It is not a FieldAI document, does not use confidential customer information, and does not claim robotics engineering experience.
+The plan stages a customer pilot from discovery and site readiness through supervised deployment, routine operations, limited unattended operation, and a Day 90 expansion decision. It defines stage gates, KPIs, acceptance tests, escalation paths, stakeholder ownership, and the evidence required to expand, remediate, narrow, or stop.
+
+## Scope
+
+This is an illustrative planning model based on public autonomous inspection concepts and enterprise AI implementation experience. It does not use confidential customer information.
+
+## Portfolio sequence
+
+1. [Autonomous Site Inspection Deployment Simulator](https://github.com/niharsrikantappa/autonomous-site-inspection-simulator): how autonomy missions fail and recover.
+2. **90-Day Autonomous Inspection Pilot Plan:** how to deploy with a customer.
+3. [Autonomy Telemetry and Incident Triage Analyzer](https://github.com/niharsrikantappa/autonomy-telemetry-incident-triage): how to diagnose operations and decide what to fix first.
 
 ## Executive summary
 
@@ -37,7 +46,7 @@ The exact robot count, routes, and operating hours should be set during discover
 
 ## Stakeholders and RACI
 
-| Workstream | Customer sponsor | Customer site lead | Customer safety lead | FieldAI TPM | FieldAI engineering | FieldAI field operations | Customer IT/security |
+| Workstream | Customer sponsor | Customer site lead | Customer safety lead | Deployment TPM | Vendor engineering | Vendor field operations | Customer IT/security |
 |---|---|---|---|---|---|---|---|
 | Business objectives and success criteria | Accountable | Consulted | Consulted | Responsible | Consulted | Consulted | Informed |
 | Site access and operating windows | Informed | Accountable | Consulted | Responsible | Informed | Responsible | Informed |
@@ -149,7 +158,7 @@ Key work:
 - Run limited unattended missions inside the approved envelope.
 - Keep a named operator on call with response-time targets.
 - Compare supervised and unattended intervention rates, completion rates, and incident patterns.
-- Validate data quality and customer workflow adoption without FieldAI staff prompting usage.
+- Validate data quality and customer workflow adoption without vendor staff prompting usage.
 - Complete a support readiness review: runbooks, spare parts, replacement robot process, software update process, and rollback plan.
 - Build the expansion business case: additional zones, robots, operating hours, expected inspection volume, staffing model, and cost per inspection.
 - Present Day 90 recommendation: expand, extend remediation, narrow scope, or stop.

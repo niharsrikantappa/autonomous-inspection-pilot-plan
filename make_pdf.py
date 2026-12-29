@@ -12,9 +12,9 @@ OUT=ROOT/'90_Day_Autonomous_Inspection_Pilot_Plan.pdf'
 NAVY='#17365D'; TEAL='#0F766E'; GRAY='#475569'; LIGHT='#EEF4F7'
 
 pages=[
-('90-Day Autonomous Inspection Pilot Plan','Nihar Srikantappa | Technical Program Management portfolio project',[
+('90-Day Autonomous Inspection Pilot Plan','Nihar Srikantappa | Autonomous inspection deployment framework',[
 ('Core question','Can autonomous inspection create repeatable customer value at an intervention rate, safety profile, and operating cost that justify expansion?'),
-('Scope note','Hypothetical planning artifact based on public autonomous-inspection concepts and enterprise AI deployment experience. Not a FieldAI document and not based on confidential customer information.'),
+('Scope note','Illustrative planning model based on public autonomous-inspection concepts and enterprise AI deployment experience. It does not use confidential customer information.'),
 ('Pilot scope','One site, one inspection zone, five to ten recurring checkpoints or routes, supervised operation first, limited unattended operation only after evidence-based gate approval.'),
 ('Success definition','Expansion is earned through mission completion, checkpoint completion, interventions per mission, safety behavior, data quality, customer adoption, support readiness, and unit economics. A successful demo alone is not enough.'),
 ]),

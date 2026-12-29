@@ -56,5 +56,5 @@
 - Operating windows:
 - Tests planned:
 - Customer actions:
-- FieldAI actions:
+- Vendor actions:
 - Risks to watch:
