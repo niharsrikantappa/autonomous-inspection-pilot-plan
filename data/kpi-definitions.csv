@@ -1,0 +1,15 @@
+category,metric,definition,gate_use
+Mission outcome,Mission success rate,Completed missions divided by scheduled missions,Day 30/60/90
+Mission outcome,Checkpoint completion rate,Completed checkpoints divided by scheduled checkpoints,Day 30/60/90
+Autonomy quality,Interventions per mission,Total operator interventions divided by scheduled missions,Day 60/90
+Autonomy quality,Interventions per operating hour,Total interventions divided by robot operating hours,Day 60/90
+Autonomy quality,Recovery success rate,Successful automatic recoveries divided by recovery attempts,Day 30/60
+Safety,Safety-critical incidents,Count of incidents involving harm collision or unsafe behavior,All gates
+Safety,Near misses,Count of events that could plausibly have caused harm or contact,All gates
+Reliability,Robot availability,Available scheduled operating time divided by total scheduled operating time,Day 60/90
+Reliability,Mean time to restore,Average minutes from incident detection to restored operation,Day 60/90
+Data value,Inspection delivery latency,Minutes from mission completion to customer-usable report,Day 30/60/90
+Data value,Findings acted on,Customer-confirmed actions resulting from inspection findings,Day 60/90
+Adoption,Active customer users,Unique customer users accessing inspection output each week,Day 60/90
+Economics,Operator minutes per completed inspection,Total operator minutes divided by completed inspections,Day 60/90
+Economics,Cost per completed inspection,Allocated pilot operating cost divided by completed inspections,Day 90
